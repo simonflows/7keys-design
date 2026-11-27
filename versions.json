@@ -1,0 +1,35 @@
+[
+  {
+    "id": "drafts",
+    "title": "Черновые стили",
+    "subtitle": "10 экспериментальных вариантов",
+    "entry": "versions/drafts/index.html",
+    "path": "versions/drafts/",
+    "pageCount": 11,
+    "styleCount": 10
+  },
+  {
+    "id": "original",
+    "title": "Первая версия",
+    "subtitle": "Дудлы и школьный характер",
+    "entry": "versions/original/index.html",
+    "path": "versions/original/",
+    "pageCount": 21
+  },
+  {
+    "id": "third",
+    "title": "Третья версия",
+    "subtitle": "Крупная типографика и открытая сетка",
+    "entry": "versions/third/index.html",
+    "path": "versions/third/",
+    "pageCount": 21
+  },
+  {
+    "id": "fourth",
+    "title": "Четвёртая версия",
+    "subtitle": "Школьные рисунки и округлые формы",
+    "entry": "versions/fourth/index.html",
+    "path": "versions/fourth/",
+    "pageCount": 21
+  }
+]

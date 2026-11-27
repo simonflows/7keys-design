@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "selection": "HTML pages, transitive local references and bundled font licenses.",
+  "checksum": "SHA-256 of sorted relative file names (forward slashes) and original file bytes, each followed by a NUL byte.",
+  "snapshots": [
+    {
+      "version": "drafts",
+      "source": "style-lab/dist",
+      "html": 11,
+      "files": 106,
+      "bytes": 4853976,
+      "omittedFiles": 19,
+      "sha256": "559ac85dd426a2355c178fb80eb823e311a681ba0528a8cc1d3b8c6741b5801c"
+    },
+    {
+      "version": "original",
+      "source": "dist",
+      "html": 21,
+      "files": 89,
+      "bytes": 3005418,
+      "omittedFiles": 12,
+      "sha256": "7c87927d1b3f6c7caf9ad82eeb13d3143afa68139b15d14390573e4d00511181"
+    },
+    {
+      "version": "third",
+      "source": "school-v3/dist",
+      "html": 21,
+      "files": 97,
+      "bytes": 3257955,
+      "omittedFiles": 16,
+      "sha256": "4b1960594861cff15de1e3ad7dfbd520969e5d89879a2eae0a5ac391f33f155c"
+    },
+    {
+      "version": "fourth",
+      "source": "school-v4/dist",
+      "html": 21,
+      "files": 100,
+      "bytes": 3284795,
+      "omittedFiles": 19,
+      "sha256": "c2f40c28a9056f581142103bbaa7f2a0ef68bb8cdad9bd26660c50f942c75656"
+    }
+  ]
+}

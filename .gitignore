@@ -1,0 +1,8 @@
+dist/
+node_modules/
+.DS_Store
+docs/screenshots/
+docs/browser-check.json
+docs/qa-screenshots/
+plan.md
+progress.md

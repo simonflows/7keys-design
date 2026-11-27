@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f4f5f7">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Дизайн сайта школы «7 ключей»: десять черновых стилей и три полные версии. Выберите вариант и посмотрите его на компьютере или телефоне.">
+  <title>7 ключей — коллекция версий сайта</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/Manrope.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#frame-stage">К просмотру сайта</a>
+  <aside class="sidebar" aria-label="Коллекция версий">
+    <a class="brand" href="./" aria-label="7 ключей — начало коллекции"><span class="brand-mark" aria-hidden="true">7</span><span><strong>7 ключей</strong><small>Дизайн сайта школы</small></span></a>
+    <div class="collection-heading"><h1>От идеи<br>к целому сайту.</h1><p>Выберите версию для просмотра.</p></div>
+    <nav class="version-list" aria-label="Версии сайта">
+      <a class="version-card" data-version="drafts" href="versions/drafts/index.html" aria-current="page"><img src="assets/drafts.webp" width="320" height="180" alt=""><span class="card-copy"><strong>Черновые стили</strong><small>10 экспериментальных вариантов</small></span><span class="card-tag">Начало</span></a>
+      <a class="version-card" data-version="original" href="versions/original/index.html"><img src="assets/original.webp" width="320" height="180" alt=""><span class="card-copy"><strong>Первая версия</strong><small>Дудлы и школьный характер</small></span></a>
+      <a class="version-card" data-version="third" href="versions/third/index.html"><img src="assets/third.webp" width="320" height="180" alt=""><span class="card-copy"><strong>Третья версия</strong><small>Типографика и открытая сетка</small></span></a>
+      <a class="version-card" data-version="fourth" href="versions/fourth/index.html"><img src="assets/fourth.webp" width="320" height="180" alt=""><span class="card-copy"><strong>Четвёртая версия</strong><small>Рисунки и округлые формы</small></span></a>
+    </nav>
+    <div class="sidebar-footer"><a href="report.html">Краткий отчёт о работе <span aria-hidden="true">↗</span></a><p>10 стилей · 3 полных сайта</p></div>
+  </aside>
+  <main class="workspace" id="main">
+    <header class="preview-toolbar">
+      <div class="preview-heading"><span class="toolbar-label">Сейчас смотрим</span><h2 id="preview-title" tabindex="-1">Черновые стили</h2></div>
+      <label class="mobile-picker"><span>Версия сайта</span><select id="version-select"><option value="drafts">Черновые стили · 10 вариантов</option><option value="original">Первая версия</option><option value="third">Третья версия</option><option value="fourth">Четвёртая версия</option></select></label>
+      <div class="preview-actions"><div class="width-picker" role="group" aria-label="Ширина просмотра"><button type="button" data-width="wide" aria-pressed="true">По ширине</button><button type="button" data-width="phone" aria-pressed="false">Телефон</button></div><a class="open-site" id="open-site" href="versions/drafts/index.html" target="_blank" rel="noopener" aria-label="Открыть сайт отдельно, в новой вкладке"><span class="open-full">Открыть отдельно</span><span class="open-short">Отдельно</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M11 3h6v6M17 3l-8 8M8 4H4v12h12v-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    </header>
+    <div class="frame-stage" id="frame-stage" tabindex="-1" data-width="wide" aria-busy="false">
+      <p class="loading-note" role="status" id="load-status" hidden>Загружаем сайт…</p>
+      <iframe id="frame-drafts" class="site-frame" src="versions/drafts/index.html" title="Черновые стили — 10 вариантов сайта школы" data-frame="drafts" allow="clipboard-write; fullscreen"></iframe>
+    </div>
+    <footer class="preview-footer"><p id="page-caption">Внутри черновых стилей есть отдельное меню из десяти вариантов.</p><a href="report.html">Об этапах работы</a></footer>
+  </main>
+  <noscript><style>.width-picker,.mobile-picker{display:none}.version-list{display:grid}.sidebar{display:flex}@media(max-width:860px){body{display:block;overflow:auto}.sidebar{width:auto;position:static;padding:20px}.collection-heading{display:none}.version-list{grid-template-columns:minmax(0,1fr)}.sidebar-footer{margin-top:16px}.workspace{height:85svh}.preview-heading{display:block}.preview-toolbar{flex-wrap:wrap}.brand{margin-bottom:20px}}</style><p class="noscript-note">Можно смотреть черновые стили ниже или открыть любую версию по ссылке.</p></noscript>
+</body>
+</html>

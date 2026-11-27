@@ -1,0 +1,4 @@
+* text=auto eol=lf
+snapshots/** -text
+portal/assets/*.woff -text
+portal/assets/*.webp -text
